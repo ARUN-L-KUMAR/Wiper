@@ -1,0 +1,17 @@
+{
+  "profile_name": "Daily Maintenance",
+  "description": "Daily system and browser maintenance",
+  "apps": [],
+  "actions": {
+    "clear_cache": false,
+    "delete_logs": false,
+    "optimize_ram": true,
+    "browser_cleanup": true,
+    "system_cleanup": true
+  },
+  "custom_rules": {
+    "skip_if_running": true,
+    "backup_before_delete": false
+  },
+  "schedule": "daily 03:00"
+}

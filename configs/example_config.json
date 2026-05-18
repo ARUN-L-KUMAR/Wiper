@@ -1,0 +1,33 @@
+{
+  "ui": {
+    "theme": "dark",
+    "accent_color": "#8B5CF6",
+    "secondary_color": "#A78BFA",
+    "background_color": "#0C0A1D",
+    "surface_color": "#1A1535",
+    "text_color": "#F5F3FF",
+    "font_family": "Segoe UI",
+    "font_size": 10,
+    "sidebar_width": 240,
+    "view_mode": "grid",
+    "animations_enabled": true
+  },
+  "safety": {
+    "safe_delete_mode": true,
+    "create_restore_point": true,
+    "backup_before_delete": true,
+    "require_confirmation": true
+  },
+  "cleaning": {
+    "system_temp": true,
+    "user_temp": true,
+    "recycle_bin": true,
+    "thumbnail_cache": true,
+    "dns_cache": true
+  },
+  "automation": {
+    "enabled": true,
+    "junk_threshold_gb": 5.0,
+    "default_profile": "Daily Maintenance"
+  }
+}

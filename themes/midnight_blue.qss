@@ -1,0 +1,34 @@
+/* PC Optimizer Pro - Midnight Blue Theme */
+
+* {
+    font-family: "Segoe UI";
+}
+
+QMainWindow {
+    background-color: #0A0E1A;
+}
+
+#sidebar {
+    background-color: #111827;
+    border-right: 1px solid #1F2937;
+}
+
+#sidebar QPushButton[active="true"] {
+    background-color: #6366F1;
+}
+
+.stat-value {
+    color: #818CF8;
+}
+
+QPushButton.primary {
+    background-color: #6366F1;
+}
+
+QPushButton.primary:hover {
+    background-color: #4F46E5;
+}
+
+QProgressBar::chunk {
+    background-color: #818CF8;
+}

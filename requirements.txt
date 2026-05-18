@@ -1,0 +1,7 @@
+PyQt6>=6.6.0
+PyQt6-Charts>=6.6.0
+psutil>=5.9.8
+pywin32>=306
+watchdog>=4.0.0
+schedule>=1.2.0
+matplotlib>=3.8.0

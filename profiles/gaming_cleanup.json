@@ -1,0 +1,23 @@
+{
+  "profile_name": "Gaming Cleanup",
+  "description": "Clean cache and optimize RAM for gaming applications",
+  "apps": ["Discord", "Steam", "Epic Games Launcher"],
+  "actions": {
+    "clear_cache": true,
+    "delete_logs": true,
+    "optimize_ram": true,
+    "browser_cleanup": false,
+    "system_cleanup": false
+  },
+  "custom_rules": {
+    "skip_if_running": false,
+    "backup_before_delete": true
+  },
+  "delay_seconds": 2,
+  "pre_actions": [
+    {"type": "notification", "message": "Starting gaming cleanup profile"}
+  ],
+  "post_actions": [
+    {"type": "notification", "message": "Gaming cleanup complete"}
+  ]
+}

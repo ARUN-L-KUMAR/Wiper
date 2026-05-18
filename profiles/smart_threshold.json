@@ -1,0 +1,25 @@
+{
+  "profile_name": "Smart Threshold Cleanup",
+  "description": "Triggered when junk exceeds threshold",
+  "apps": [],
+  "actions": {
+    "system_cleanup": true,
+    "browser_cleanup": true,
+    "optimize_ram": true
+  },
+  "pre_actions": [
+    {
+      "type": "condition",
+      "condition": {
+        "field": "junk_size_gb",
+        "operator": ">",
+        "value": 5,
+        "then_profile": "Daily Maintenance"
+      }
+    }
+  ],
+  "custom_rules": {
+    "skip_if_running": true,
+    "backup_before_delete": true
+  }
+}
