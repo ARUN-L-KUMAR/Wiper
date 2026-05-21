@@ -1,0 +1,2 @@
+# Optional — enables RAM optimization details and working-set cleanup
+psutil>=5.9.0
